@@ -1,37 +1,44 @@
 ip,list,first_seen,last_seen,activity,protocols,country,asn,events,samples_sha256
-152.53.187.66,attacker,2026-12-10T23:22:58Z,2026-12-21T19:59:24Z,service-bruteforce,vnc,DE,AS197540 netcup GmbH,33038,
-103.153.68.126,infected-device,2026-11-30T00:18:03Z,2026-12-21T19:57:20Z,login shell-commands,telnet,VN,AS131366 Lanit Technology and Communication Joint Stock Company,551775,
+103.153.68.126,infected-device,2026-11-30T00:18:03Z,2026-12-21T20:41:56Z,login shell-commands,telnet,VN,AS131366 Lanit Technology and Communication Joint Stock Company,552764,
+152.53.187.66,attacker,2026-12-10T23:22:58Z,2026-12-21T20:41:35Z,service-bruteforce,vnc,DE,AS197540 netcup GmbH,33145,
+85.121.215.60,attacker,2026-12-21T14:35:17Z,2026-12-21T20:41:10Z,service-bruteforce,vnc,US,AS9009 M247 Europe SRL,37,
+213.230.111.14,attacker,2026-12-21T20:41:04Z,2026-12-21T20:41:08Z,login,ssh,UZ,"AS8193 ""Uzbektelekom"" Joint Stock Company",4,01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b a8460f446be540410004b1a8db4083773fa46f7fe76fa84219c93daa1669f8f2
+103.155.47.50,attacker,2026-12-07T10:13:52Z,2026-12-21T20:38:50Z,login malware-download shell-commands,ssh,ID,AS141049 PT Profesional Internet Indonesia,74,a8460f446be540410004b1a8db4083773fa46f7fe76fa84219c93daa1669f8f2
+187.107.27.62,attacker,2026-12-21T19:15:07Z,2026-12-21T20:32:40Z,login shell-commands,ssh,BR,AS28573 Claro NXT Telecomunicacoes Ltda,28,
+2.57.121.112,attacker,2026-11-21T21:55:47Z,2026-12-21T20:29:48Z,login,ssh,GB,AS47890 UNMANAGED LTD,3860,
+144.22.238.238,attacker,2026-11-21T20:43:58Z,2026-12-21T20:29:09Z,login malware-download malware-upload shell-commands,ssh,BR,AS31898 Oracle Corporation,658,2146a9c89601763189a3369e23ed9df93d0e7de9d57d68cd2aa53c8566297356 509d921854da6c37be956d7f736779b206e9f5a50ae15b082219113b5a565f29 f04343dea19a7571b3a7bb3e523b9d32d8e50d58201e60e7770e4a72648fbe64
+181.79.54.202,attacker,2026-12-21T20:26:57Z,2026-12-21T20:27:11Z,login shell-commands,ssh,CO,AS18747 IFX Corporation,8,
+34.139.145.92,attacker,2026-12-16T16:15:09Z,2026-12-21T20:25:51Z,service-bruteforce,postgres,US,AS396982 Google LLC,265,
+45.194.92.23,attacker,2026-12-21T19:09:44Z,2026-12-21T20:24:46Z,login shell-commands,ssh,CA,AS215925 VPSVAULT.HOST LTD,40,
+80.94.95.115,attacker,2026-11-29T02:20:24Z,2026-12-21T20:24:24Z,login tunnel,ssh,BG,AS204428 SS-Net,262,
+193.24.211.213,attacker,2026-12-03T17:24:38Z,2026-12-21T20:13:58Z,login tunnel,ssh,HK,AS215929 Data Campus Limited,142,
+80.94.95.116,attacker,2026-11-29T02:09:44Z,2026-12-21T20:00:20Z,login tunnel,ssh,BG,AS204428 SS-Net,238,
+2.57.121.25,attacker,2026-11-21T21:22:16Z,2026-12-21T20:00:08Z,login,ssh,GB,AS47890 UNMANAGED LTD,3101,
+78.128.112.74,attacker,2026-11-21T20:43:17Z,2026-12-21T19:59:11Z,login shell-commands,ssh,BG,AS208637 4 Vendeta Ltd,149,
+64.89.163.81,attacker,2026-11-23T21:05:24Z,2026-12-21T19:58:39Z,service-bruteforce,postgres,DE,"AS401626 Netiface America, Inc.",19,
 198.46.134.48,attacker,2026-11-30T20:35:56Z,2026-12-21T19:57:01Z,login shell-commands,telnet,US,AS14670 WHG Hosting Services Ltd,689,
-45.194.92.23,attacker,2026-12-21T19:09:44Z,2026-12-21T19:54:46Z,login shell-commands,ssh,CA,AS215925 VPSVAULT.HOST LTD,28,
-34.139.145.92,attacker,2026-12-16T16:15:09Z,2026-12-21T19:52:47Z,service-bruteforce,postgres,US,AS396982 Google LLC,264,
-80.94.95.115,attacker,2026-11-29T02:20:24Z,2026-12-21T19:47:21Z,login tunnel,ssh,BG,AS204428 SS-Net,260,
 141.101.175.139,infected-device,2026-12-21T19:44:42Z,2026-12-21T19:44:47Z,login,telnet,RU,"AS206385 OOO ""SPETSTELECOM-YUG""",2,
-80.94.95.118,attacker,2026-11-21T20:23:33Z,2026-12-21T19:44:32Z,login tunnel,ssh,BG,AS204428 SS-Net,890,
-85.121.215.60,attacker,2026-12-21T14:35:17Z,2026-12-21T19:42:59Z,service-bruteforce,vnc,US,AS9009 M247 Europe SRL,32,
-187.107.27.62,attacker,2026-12-21T19:15:07Z,2026-12-21T19:41:40Z,login,ssh,BR,AS28573 Claro NXT Telecomunicacoes Ltda,12,
+80.94.95.118,attacker,2026-11-21T22:41:56Z,2026-12-21T19:44:32Z,login tunnel,ssh,BG,AS204428 SS-Net,866,
 77.90.185.29,attacker,2026-11-25T02:14:27Z,2026-12-21T19:40:32Z,login tunnel,ssh,DE,AS213790 Limited Network LTD,874,
 45.194.92.124,attacker,2026-12-20T04:43:47Z,2026-12-21T19:38:55Z,login shell-commands,telnet,CA,AS215925 VPSVAULT.HOST LTD,36,
 102.220.161.84,attacker,2026-12-20T09:44:31Z,2026-12-21T19:38:42Z,login tunnel,ssh,SI,AS197769 VPS Dedicated LLC,7,
 186.195.16.41,infected-device,2026-12-13T15:07:36Z,2026-12-21T19:38:02Z,login shell-commands,telnet,BR,AS262907 BRASIL TECPAR | AMIGO | AVATO,308,
 209.182.232.6,attacker,2026-12-21T19:36:50Z,2026-12-21T19:37:03Z,service-bruteforce,postgres,IN,"AS29802 HIVELOCITY, Inc.",16,
 41.33.45.100,attacker,2026-11-26T02:42:27Z,2026-12-21T19:36:32Z,login malware-download malware-upload shell-commands,ssh,EG,AS8452 TE-AS,23,01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b 7a9da7d10aa80b0f9e2e3f9e518030c86026a636e0b6de35905e15dd4c8e3e2d a8460f446be540410004b1a8db4083773fa46f7fe76fa84219c93daa1669f8f2
-80.94.95.116,attacker,2026-11-29T02:09:44Z,2026-12-21T19:35:42Z,login tunnel,ssh,BG,AS204428 SS-Net,237,
 64.89.163.91,attacker,2026-12-21T19:28:07Z,2026-12-21T19:28:08Z,service-bruteforce,mysql,DE,AS218063 Raihan Fauzan Hakim,3,
-2.57.121.112,attacker,2026-11-21T20:34:30Z,2026-12-21T19:27:00Z,login,ssh,GB,AS47890 UNMANAGED LTD,3862,
-92.118.39.77,attacker,2026-11-21T20:00:58Z,2026-12-21T19:19:28Z,login shell-commands,ssh,US,AS47890 UNMANAGED LTD,2301,a151d3f4f2422531f30a843ffb35479596c86722bb103bdf8591105687f9b125
+92.118.39.77,attacker,2026-11-21T20:42:21Z,2026-12-21T19:19:28Z,login shell-commands,ssh,US,AS47890 UNMANAGED LTD,2283,a151d3f4f2422531f30a843ffb35479596c86722bb103bdf8591105687f9b125
 193.32.162.84,attacker,2026-11-23T02:48:04Z,2026-12-21T19:19:18Z,login shell-commands,ssh,NL,AS47890 UNMANAGED LTD,1537,
 46.98.62.16,infected-device,2026-12-21T19:10:32Z,2026-12-21T19:10:32Z,login,telnet,UA,AS15377 TRADITIONAL LLC,1,
 104.250.53.191,attacker,2026-12-21T19:08:44Z,2026-12-21T19:09:06Z,login,telnet,HK,AS137280 Kingsoft cloud corporation limited,7,
 120.57.125.196,infected-device,2026-12-21T18:33:50Z,2026-12-21T19:03:50Z,login shell-commands,telnet,IN,AS17813 Mahanagar Telephone Nigam Limited,537,
 123.53.231.228,infected-device,2026-12-21T18:54:11Z,2026-12-21T18:54:20Z,login shell-commands,telnet,CN,AS4134 CHINANET BACKBONE,11,
 164.30.7.153,attacker,2026-11-23T07:27:43Z,2026-12-21T18:46:17Z,login shell-commands,ssh,DE,AS6878 T-Systems International GmbH,892,
-193.46.255.86,attacker,2026-11-21T20:28:36Z,2026-12-21T18:42:53Z,login tunnel,ssh,GB,AS47890 UNMANAGED LTD,1654,
+193.46.255.86,attacker,2026-11-21T23:40:45Z,2026-12-21T18:42:53Z,login tunnel,ssh,GB,AS47890 UNMANAGED LTD,1651,
 45.153.34.81,attacker,2026-12-04T10:34:01Z,2026-12-21T18:40:11Z,service-bruteforce,mysql,NL,AS197170 TechTies Inc.,6,
 163.5.26.124,attacker,2026-12-21T17:16:00Z,2026-12-21T18:31:57Z,service-bruteforce,vnc,DE,AS201131 LGH NETWORK,1995,
 102.220.161.119,attacker,2026-12-04T00:21:04Z,2026-12-21T18:19:25Z,login tunnel,ssh,SI,AS197769 VPS Dedicated LLC,33,
 196.251.69.93,attacker,2026-12-21T09:04:59Z,2026-12-21T18:14:33Z,login malware-download shell-commands,telnet,US,AS219509 PrivateSector LLC,37,2bc672e8c0f0087119fc6d375e87973a7edd4a1c95a0a4338c2de237719c56fe f51dacfc4e556ac895d52939e7f7decfea2578ce2f589fb28ac4c72c6a69b741
 104.238.24.254,attacker,2026-12-19T19:59:15Z,2026-12-21T18:05:22Z,login malware-download service-bruteforce shell-commands,ftp ssh,KZ,AS49791 Newserverlife LLC,45,3659087add2c9fa25ec507e30a0f98e9e76a708e719f82189240e7b257598a68 73c8412b3119e928521d17858530455b220193e27da9e0c8a8fd0b3035d295a7
-2.57.121.25,attacker,2026-11-21T20:19:58Z,2026-12-21T17:53:06Z,login,ssh,GB,AS47890 UNMANAGED LTD,3106,
 185.93.91.115,infected-device,2026-12-21T17:49:06Z,2026-12-21T17:49:25Z,login,telnet,AZ,AS205317 MAXINET LLC,4,
 79.140.115.46,attacker,2026-12-21T01:59:52Z,2026-12-21T17:47:38Z,login shell-commands,ssh,DE,AS15366 DNS:NET Internet Service GmbH,17502,
 43.167.191.125,attacker,2026-12-20T00:40:32Z,2026-12-21T16:55:59Z,login shell-commands,ssh,JP,"AS132203 Tencent Building, Kejizhongyi Avenue",4,
@@ -134,7 +141,6 @@ ip,list,first_seen,last_seen,activity,protocols,country,asn,events,samples_sha25
 35.210.114.22,attacker,2026-12-04T02:20:26Z,2026-12-21T03:01:12Z,login,ssh telnet,BE,AS43515 Google Ireland Limited,9,
 35.210.242.117,attacker,2026-12-21T02:41:53Z,2026-12-21T02:42:21Z,login,telnet,BE,AS43515 Google Ireland Limited,7,
 200.225.115.131,infected-device,2026-12-21T02:41:03Z,2026-12-21T02:41:03Z,login,telnet,BR,AS268207 RVT SERVICOS DE TELECOMUNICACOES LTDA,1,
-193.24.211.213,attacker,2026-12-03T17:24:38Z,2026-12-21T02:29:16Z,login tunnel,ssh,HK,AS215929 Data Campus Limited,141,
 36.108.168.47,attacker,2026-12-03T22:07:47Z,2026-12-21T02:20:23Z,login malware-upload shell-commands,ssh,CN,AS137695 CHINATELECOM Xinjiang Wulumuqi MAN network,18,7a9da7d10aa80b0f9e2e3f9e518030c86026a636e0b6de35905e15dd4c8e3e2d
 79.176.20.247,attacker,2026-12-21T02:17:43Z,2026-12-21T02:19:10Z,service-bruteforce,mysql,JP,AS21859 Zenlayer Inc,9,
 221.216.146.70,infected-device,2026-12-20T13:19:29Z,2026-12-21T01:59:42Z,login malware-download service-bruteforce shell-commands,ftp mysql redis telnet,CN,AS4808 China Unicom Beijing Province Network,1125,51527d5b009d9a12bd6333608995babf5c5d206a2152a370eb4af65782d51e78 ce82d5bd91b3eedf524cb08b233986e3128cd369b5400898738c5557be8fe081
@@ -241,7 +247,6 @@ ip,list,first_seen,last_seen,activity,protocols,country,asn,events,samples_sha25
 112.46.212.36,infected-device,2026-12-20T12:00:01Z,2026-12-20T12:02:52Z,login shell-commands,telnet,CN,"AS9808 China Mobile Communications Group Co., Ltd.",34,
 45.135.163.69,attacker,2026-12-20T11:56:09Z,2026-12-20T11:56:35Z,service-bruteforce,postgres,US,"AS400175 Microtronix ESolutions, LLC",86,
 121.10.252.100,attacker,2026-12-13T20:17:42Z,2026-12-20T11:54:29Z,login,ssh,CN,AS4134 CHINANET BACKBONE,3,
-144.22.238.238,attacker,2026-11-21T20:43:58Z,2026-12-20T11:47:54Z,login malware-download malware-upload shell-commands,ssh,BR,AS31898 Oracle Corporation,644,2146a9c89601763189a3369e23ed9df93d0e7de9d57d68cd2aa53c8566297356 509d921854da6c37be956d7f736779b206e9f5a50ae15b082219113b5a565f29 f04343dea19a7571b3a7bb3e523b9d32d8e50d58201e60e7770e4a72648fbe64
 223.197.231.77,infected-device,2026-12-20T11:45:33Z,2026-12-20T11:46:35Z,login malware-download shell-commands,telnet,HK,AS4760 HKT Limited,34,b9b17c4bfb3a6a9057922c57a60a991b968692dd5e62f097409f63b9e81f2531
 43.133.186.237,attacker,2026-12-20T11:38:17Z,2026-12-20T11:38:23Z,login shell-commands,ssh,JP,"AS132203 Tencent Building, Kejizhongyi Avenue",5,
 42.1.65.89,attacker,2026-11-28T07:40:04Z,2026-12-20T11:36:51Z,login shell-commands,ssh,VN,AS131429 MOBIFONE Corporation,26,
@@ -312,7 +317,6 @@ ip,list,first_seen,last_seen,activity,protocols,country,asn,events,samples_sha25
 194.44.107.186,infected-device,2026-12-20T02:18:40Z,2026-12-20T02:18:40Z,login,telnet,UA,AS3255 UARNet-Eksintech,1,
 45.198.224.188,attacker,2026-12-04T01:29:23Z,2026-12-20T02:09:50Z,login malware-download shell-commands,telnet,CA,AS215925 VPSVAULT.HOST LTD,3068,bed3d922ac28ab9510ce15ee0ad61b1d0bc88dd672c83655641c3408d20d8f66 dda9643a4c221c38ebd2cb3ca8d9e9c446e9c98e4361ff3358efb8c6a5341386
 201.32.233.229,infected-device,2026-12-20T02:00:15Z,2026-12-20T02:00:28Z,login,telnet,BR,AS7738 V tal,4,
-78.128.112.74,attacker,2026-11-21T20:43:17Z,2026-12-20T01:53:56Z,login shell-commands,ssh,BG,AS208637 4 Vendeta Ltd,148,
 35.237.94.18,attacker,2026-11-29T07:41:04Z,2026-12-20T01:41:47Z,login malware-download shell-commands,ssh,US,AS396982 Google LLC,72,01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b a8460f446be540410004b1a8db4083773fa46f7fe76fa84219c93daa1669f8f2
 51.178.84.57,attacker,2026-11-25T21:41:45Z,2026-12-20T01:37:06Z,login shell-commands,ssh,FR,AS16276 OVH SAS,72,
 59.144.92.154,attacker,2026-12-18T01:36:57Z,2026-12-20T01:33:08Z,login shell-commands,ssh,IN,"AS24560 Bharti Airtel Ltd., Telemedia Services",74,
@@ -353,7 +357,7 @@ ip,list,first_seen,last_seen,activity,protocols,country,asn,events,samples_sha25
 138.226.239.234,attacker,2026-11-21T22:43:38Z,2026-12-19T22:38:58Z,login tunnel,ssh,NL,AS44589 admin@ntservers.pro,853,
 43.167.20.102,attacker,2026-12-19T22:28:31Z,2026-12-19T22:28:36Z,login shell-commands,ssh,JP,"AS132203 Tencent Building, Kejizhongyi Avenue",5,
 156.232.10.218,attacker,2026-12-19T21:24:36Z,2026-12-19T22:26:56Z,login shell-commands,ssh,HK,AS138152 YISU CLOUD LTD,39,
-138.226.239.233,attacker,2026-11-21T20:23:46Z,2026-12-19T22:25:26Z,login tunnel,ssh,NL,AS44589 admin@ntservers.pro,938,
+138.226.239.233,attacker,2026-11-21T22:42:38Z,2026-12-19T22:25:26Z,login tunnel,ssh,NL,AS44589 admin@ntservers.pro,936,
 106.12.146.250,attacker,2026-12-19T22:25:22Z,2026-12-19T22:25:22Z,login,ssh,CN,"AS38365 Beijing Baidu Netcom Science and Technology Co., Ltd.",1,
 185.204.171.55,attacker,2026-12-19T22:24:34Z,2026-12-19T22:24:40Z,login shell-commands,ssh,DE,AS57568 ARVANCLOUD GLOBAL TECHNOLOGIES L.L.C,5,
 64.89.163.92,attacker,2026-12-08T01:10:53Z,2026-12-19T22:23:52Z,service-bruteforce,mysql,DE,"AS401626 Netiface America, Inc.",6,
@@ -638,7 +642,6 @@ ip,list,first_seen,last_seen,activity,protocols,country,asn,events,samples_sha25
 202.29.230.44,attacker,2026-12-18T08:34:29Z,2026-12-18T08:45:33Z,login shell-commands,ssh,TH,AS4621 UNINET-TH,1505,
 36.139.201.55,attacker,2026-12-18T08:33:49Z,2026-12-18T08:33:49Z,login shell-commands,ssh,CN,"AS9808 China Mobile Communications Group Co., Ltd.",2,
 212.164.178.212,infected-device,2026-12-18T08:28:03Z,2026-12-18T08:28:03Z,login,telnet,RU,AS12389 PJSC Rostelecom,1,
-64.89.163.81,attacker,2026-11-23T21:05:24Z,2026-12-18T08:08:23Z,service-bruteforce,postgres,DE,"AS401626 Netiface America, Inc.",17,
 64.89.163.137,attacker,2026-11-21T23:40:01Z,2026-12-18T07:56:26Z,service-bruteforce,postgres,DE,"AS401626 Netiface America, Inc.",33,
 190.31.110.191,infected-device,2026-12-18T07:55:23Z,2026-12-18T07:55:23Z,login,telnet,AR,AS7303 Telecom Argentina S.A.,1,
 45.249.246.220,attacker,2026-12-18T07:49:23Z,2026-12-18T07:49:29Z,login shell-commands,ssh,HK,AS135377 UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,5,
@@ -771,7 +774,6 @@ ip,list,first_seen,last_seen,activity,protocols,country,asn,events,samples_sha25
 195.178.110.26,attacker,2026-11-25T03:40:16Z,2026-12-17T17:02:38Z,login shell-commands,ssh,AD,AS48090 TECHOFF SRV LIMITED,851,
 43.106.17.250,attacker,2026-11-26T04:48:03Z,2026-12-17T16:54:51Z,login shell-commands,ssh,SG,"AS45102 Alibaba (US) Technology Co., Ltd.",6,
 103.60.175.201,attacker,2026-12-12T06:50:54Z,2026-12-17T16:53:22Z,login shell-commands,ssh,BD,AS63996 Mazeda Networks Limited,24,
-103.155.47.50,attacker,2026-12-07T10:13:52Z,2026-12-17T16:53:07Z,login malware-download shell-commands,ssh,ID,AS141049 PT Profesional Internet Indonesia,71,a8460f446be540410004b1a8db4083773fa46f7fe76fa84219c93daa1669f8f2
 14.17.59.195,attacker,2026-12-17T16:42:35Z,2026-12-17T16:47:35Z,login malware-upload,ssh,CN,AS4134 CHINANET BACKBONE,2,77ccd5ae0a102102b1c2032ff7f1fa8cc2f1069276f964210e644e1b21d8dd1f
 189.147.225.19,attacker,2026-11-27T13:29:27Z,2026-12-17T16:47:35Z,login malware-download shell-commands,ssh,MX,AS8151 Uninet S.A. de C.V.,82,01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b a8460f446be540410004b1a8db4083773fa46f7fe76fa84219c93daa1669f8f2
 103.60.175.193,attacker,2026-12-17T16:41:08Z,2026-12-17T16:41:08Z,login,ssh,BD,AS63996 Mazeda Networks Limited,1,
@@ -832,7 +834,7 @@ ip,list,first_seen,last_seen,activity,protocols,country,asn,events,samples_sha25
 180.76.146.235,attacker,2026-12-02T00:01:41Z,2026-12-17T11:07:55Z,login shell-commands,ssh,CN,"AS38365 Beijing Baidu Netcom Science and Technology Co., Ltd.",24,
 92.118.39.50,attacker,2026-11-28T10:16:50Z,2026-12-17T11:03:31Z,login shell-commands,ssh,US,AS47890 UNMANAGED LTD,519,a151d3f4f2422531f30a843ffb35479596c86722bb103bdf8591105687f9b125
 101.96.197.182,attacker,2026-12-17T10:52:06Z,2026-12-17T10:52:06Z,login,ssh,CN,"AS137718 Beijing Volcano Engine Technology Co., Ltd.",1,
-92.205.109.198,attacker,2026-11-21T19:58:24Z,2026-12-17T10:44:32Z,service-bruteforce,vnc,FR,AS21499 Host Europe GmbH,54988,
+92.205.109.198,attacker,2026-11-21T20:41:17Z,2026-12-17T10:44:32Z,service-bruteforce,vnc,FR,AS21499 Host Europe GmbH,54915,
 38.54.96.172,attacker,2026-12-17T09:11:21Z,2026-12-17T10:37:23Z,login,ssh,MY,AS154177 LIGHT NODE LIMITED,35,
 120.57.96.179,infected-device,2026-12-17T10:35:55Z,2026-12-17T10:36:02Z,login shell-commands,telnet,IN,AS17813 Mahanagar Telephone Nigam Limited,49,
 211.253.37.225,attacker,2026-11-29T16:07:52Z,2026-12-17T10:28:36Z,login malware-download shell-commands,ssh,KR,AS4766 Korea Telecom,64,01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b a8460f446be540410004b1a8db4083773fa46f7fe76fa84219c93daa1669f8f2
@@ -1901,7 +1903,7 @@ ip,list,first_seen,last_seen,activity,protocols,country,asn,events,samples_sha25
 14.225.84.136,attacker,2026-12-10T23:48:58Z,2026-12-10T23:50:00Z,login malware-upload,ssh,VN,AS135905 VIETNAM POSTS AND TELECOMMUNICATIONS GROUP,2,7a9da7d10aa80b0f9e2e3f9e518030c86026a636e0b6de35905e15dd4c8e3e2d
 138.204.132.133,infected-device,2026-12-10T23:22:23Z,2026-12-10T23:22:56Z,login malware-download shell-commands,telnet,BR,AS263888 FIUZA INFORMÁTICA & TELECOMUNICAÇÃO LTDA ME,13,a04ac6d98ad989312783d4fe3456c53730b212c79a426fb215708b6c6daa3de3
 179.6.164.130,attacker,2026-11-27T20:29:37Z,2026-12-10T22:44:56Z,login malware-download shell-commands,ssh,PE,AS12252 America Movil Peru S.A.C.,54,01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b a8460f446be540410004b1a8db4083773fa46f7fe76fa84219c93daa1669f8f2
-77.239.124.74,attacker,2026-11-21T20:00:59Z,2026-12-10T22:37:39Z,login shell-commands,ssh,FR,AS198364 BANATSYNC SRL,1911,
+77.239.124.74,attacker,2026-11-21T20:42:15Z,2026-12-10T22:37:39Z,login shell-commands,ssh,FR,AS198364 BANATSYNC SRL,1532,
 50.6.206.81,attacker,2026-12-10T21:49:14Z,2026-12-10T22:15:12Z,login,ssh,US,AS31898 Oracle Corporation,8,
 2.180.200.198,infected-device,2026-12-10T21:58:01Z,2026-12-10T21:58:53Z,login shell-commands,telnet,IR,AS58224 Iran Telecommunication Company PJS,49,
 165.154.65.199,attacker,2026-12-10T21:00:05Z,2026-12-10T21:51:04Z,login shell-commands,ssh,HK,AS135377 UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,33,
@@ -2452,7 +2454,7 @@ ip,list,first_seen,last_seen,activity,protocols,country,asn,events,samples_sha25
 175.198.62.180,attacker,2026-12-03T15:15:38Z,2026-12-07T20:05:56Z,login malware-download shell-commands,ssh,KR,AS4766 Korea Telecom,35,a8460f446be540410004b1a8db4083773fa46f7fe76fa84219c93daa1669f8f2
 145.239.89.124,attacker,2026-12-03T03:38:40Z,2026-12-07T20:01:08Z,login malware-download shell-commands,ssh,PL,AS16276 OVH SAS,27,a8460f446be540410004b1a8db4083773fa46f7fe76fa84219c93daa1669f8f2
 87.110.68.59,infected-device,2026-12-02T07:33:14Z,2026-12-07T19:58:52Z,login malware-download shell-commands,telnet,LV,AS12578 SIA Tet,189,2c628c6f25eb117e4859756ac375e35814d9949780e9c4e02da156a3fc49e9e6
-193.187.110.158,attacker,2026-11-21T20:28:37Z,2026-12-07T19:56:02Z,login tunnel,ssh,TR,AS153947 FAST ZONE IT,494,
+193.187.110.158,attacker,2026-11-21T20:46:11Z,2026-12-07T19:56:02Z,login tunnel,ssh,TR,AS153947 FAST ZONE IT,493,
 121.155.6.214,infected-device,2026-11-27T03:15:23Z,2026-12-07T19:53:34Z,login malware-download shell-commands,telnet,KR,AS4766 Korea Telecom,342,2c628c6f25eb117e4859756ac375e35814d9949780e9c4e02da156a3fc49e9e6
 94.131.213.253,attacker,2026-12-07T19:50:48Z,2026-12-07T19:50:48Z,login,telnet,UA,AS35586 VOLYN OPTICAL NETWORKS LLC,1,
 103.61.44.43,attacker,2026-12-07T19:27:01Z,2026-12-07T19:50:29Z,login,ssh,VN,AS131434 Scom Technology Join stock company,5,a8460f446be540410004b1a8db4083773fa46f7fe76fa84219c93daa1669f8f2
@@ -3565,7 +3567,7 @@ ip,list,first_seen,last_seen,activity,protocols,country,asn,events,samples_sha25
 162.248.100.97,attacker,2026-11-27T07:42:43Z,2026-12-01T22:29:49Z,login,ssh,US,"AS397031 GALAXYGATE, LLC",16,
 181.7.20.207,infected-device,2026-12-01T22:18:54Z,2026-12-01T22:18:54Z,login,telnet,AR,AS7303 Telecom Argentina S.A.,1,
 175.142.198.166,infected-device,2026-12-01T22:12:11Z,2026-12-01T22:15:11Z,login malware-download shell-commands,telnet,MY,AS4788 TM TECHNOLOGY SERVICES SDN. BHD.,174,5719bf7113fb6d32a1d54a8b2acb325775e1b775acd7d122a4022bd71ce61394 64fa5cb7af0e917151780728dad0f4bb2b29ffe8713230bb7fcf750800c37f6f 7619b5aba6a23f92ce022261c8b019f19d3db182e9e11d093e6e201ea484ee02 dec90188c022f8be762d1019613d9c1bf25beba5583e8ad1699aad59f763add2 e4fc09d4cca11db7f59b23bab410d0556a675a52b0e8ca32c3e047d5cc5a4016 f0d58253837b4a9465e109f9cc36b282583c59984a6ca2f4bcbd2bbd14010316 f6b8912ca588d1d7983bb011d09299f216c3c3e0d20af69817e68b0db1fe3f38
-220.93.200.5,infected-device,2026-11-21T20:26:02Z,2026-12-01T21:34:22Z,login malware-download shell-commands,telnet,KR,AS4766 Korea Telecom,285,2c628c6f25eb117e4859756ac375e35814d9949780e9c4e02da156a3fc49e9e6 59ee45cea1088bc5384036de54bc970b423737b3b79b8aebd69971aa0e692b17 fb43ab69b740ac0a5c3e109648c32f8881f77a26924a4cb0b6f94a82a48b9ac1
+220.93.200.5,infected-device,2026-11-22T20:38:56Z,2026-12-01T21:34:22Z,login malware-download shell-commands,telnet,KR,AS4766 Korea Telecom,228,2c628c6f25eb117e4859756ac375e35814d9949780e9c4e02da156a3fc49e9e6 59ee45cea1088bc5384036de54bc970b423737b3b79b8aebd69971aa0e692b17 fb43ab69b740ac0a5c3e109648c32f8881f77a26924a4cb0b6f94a82a48b9ac1
 41.213.196.7,infected-device,2026-12-01T21:24:21Z,2026-12-01T21:24:23Z,login shell-commands,telnet,RE,AS37002 Reunicable SAS,12,
 192.95.10.215,attacker,2026-12-01T21:12:27Z,2026-12-01T21:12:28Z,login,ssh,CA,AS16276 OVH SAS,2,
 79.189.129.106,infected-device,2026-12-01T21:09:18Z,2026-12-01T21:09:48Z,login malware-download shell-commands,telnet,PL,AS5617 Orange Polska Spolka Akcyjna,57,2c628c6f25eb117e4859756ac375e35814d9949780e9c4e02da156a3fc49e9e6
@@ -4344,7 +4346,7 @@ ip,list,first_seen,last_seen,activity,protocols,country,asn,events,samples_sha25
 201.123.217.208,infected-device,2026-11-26T19:10:46Z,2026-11-26T19:10:46Z,login,telnet,MX,AS8151 Uninet S.A. de C.V.,1,
 109.160.32.39,attacker,2026-11-26T17:19:45Z,2026-11-26T19:05:55Z,login shell-commands,ssh,NL,AS198364 BANATSYNC SRL,1340,
 50.118.223.78,attacker,2026-11-26T18:39:48Z,2026-11-26T18:39:48Z,login,ssh,CL,AS396356 Latitude.sh,1,
-109.160.32.103,attacker,2026-11-21T20:12:07Z,2026-11-26T18:32:16Z,login shell-commands,ssh,NL,AS198364 BANATSYNC SRL,1552,
+109.160.32.103,attacker,2026-11-22T12:02:21Z,2026-11-26T18:32:16Z,login shell-commands,ssh,NL,AS198364 BANATSYNC SRL,1450,
 45.90.163.37,attacker,2026-11-24T07:51:13Z,2026-11-26T18:31:21Z,login malware-download shell-commands,telnet,FR,AS39421 Sapinet SAS,1331,048d2f354e35b1f6ecb6a6554016f9643e2c456bf9ea5b3d79e8bfd59fb4ca5c 185a78a83641d0abe00a04e69c45611f10e0095bb957618571cd172e75db93ae 1c31175dfbf159e367608f4390b4695dc1ddad7f131fe7f623cb03ee7e617bb6 1d175e3be95220d0dadc1c8a4c501c06376d90d4e878d798b90731371f7278b7 274180ab59aed5e9061f0f21f9f4f39443ebd891aae4d4bf91af93669232e64d 3986542ca05af29d67d9f1fa9c40b0f794334549b22e34ebd341f9460b56b198 409b6ca97e040c23d47e37c3035c567e76ceb8e23b5d7f71419c86cde1f854fb 58b070fb7173b12de35917b8b949dccb8b52fdee3a7e2adf0dfcbfe043a60516 7d030aef7203625c27daa9d220ac1560adfb3a61572f14b2ddd853f1dd35a6cb a48d5f63bb0727aad2d66f74b04dde79ebc39372b1c400d17051168d41fcb005 ae417390f0b9a3066a1d7986d5d9fce2799a67776f115128d5320f0766ad10a0 d00e2adc79361b6f4fb66e3a580c3300ff240c0cf29ccbfbee1e749d6f0bc126 dafbd79d183b0d4abd915f17daa6be9dfa437a688a1dedde9276e4e481e6b020 f3223d582b73ceae6cd3f35413554b18714b51524141149ceac811a3e341ec27
 178.128.111.155,attacker,2026-11-26T18:26:47Z,2026-11-26T18:26:58Z,login shell-commands,ssh,SG,"AS14061 DigitalOcean, LLC",2,
 85.234.119.95,infected-device,2026-11-26T18:12:29Z,2026-11-26T18:12:29Z,login,telnet,RU,"AS25381 LLC ""Svyaztranzit""",1,
@@ -4588,7 +4590,7 @@ ip,list,first_seen,last_seen,activity,protocols,country,asn,events,samples_sha25
 59.15.58.148,attacker,2026-11-24T20:18:13Z,2026-11-24T20:54:17Z,login malware-download shell-commands,ssh,KR,AS4766 Korea Telecom,37,01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b a8460f446be540410004b1a8db4083773fa46f7fe76fa84219c93daa1669f8f2
 193.34.77.251,attacker,2026-11-24T20:53:57Z,2026-11-24T20:53:59Z,login,ssh,DE,AS213250 Dominic Scholz trading as ITP-Solutions GmbH & Co. KG,4,
 58.20.236.52,attacker,2026-11-24T20:20:40Z,2026-11-24T20:28:42Z,login,ssh,CN,AS4837 CHINA UNICOM China169 Backbone,4,
-179.0.183.146,infected-device,2026-11-21T19:58:38Z,2026-11-24T20:21:52Z,login shell-commands,telnet,AR,AS270044 CORRIENTES TELECOMUNICACIONES S.A.P.E.M.,124,
+179.0.183.146,infected-device,2026-11-24T20:21:42Z,2026-11-24T20:21:52Z,login shell-commands,telnet,AR,AS270044 CORRIENTES TELECOMUNICACIONES S.A.P.E.M.,62,
 190.124.58.204,infected-device,2026-11-24T20:21:42Z,2026-11-24T20:21:51Z,login shell-commands,telnet,AR,AS265776 MEYNET,62,
 5.202.176.14,infected-device,2026-11-24T20:13:04Z,2026-11-24T20:13:08Z,login shell-commands,telnet,IR,AS49100 Pishgaman Toseeh Ertebatat Company (Private Joint Stock),12,
 103.182.235.156,attacker,2026-11-24T20:08:30Z,2026-11-24T20:09:35Z,login malware-upload,ssh,ID,AS17995 PT iForte Global Internet,2,7a9da7d10aa80b0f9e2e3f9e518030c86026a636e0b6de35905e15dd4c8e3e2d
@@ -4803,7 +4805,7 @@ ip,list,first_seen,last_seen,activity,protocols,country,asn,events,samples_sha25
 109.160.32.117,attacker,2026-11-22T10:11:30Z,2026-11-22T19:52:51Z,login shell-commands,ssh,NL,AS198364 BANATSYNC SRL,209,
 83.23.167.151,infected-device,2026-11-22T19:24:14Z,2026-11-22T19:24:14Z,login shell-commands,telnet,PL,AS5617 Orange Polska Spolka Akcyjna,6,
 182.92.151.120,attacker,2026-11-22T19:05:20Z,2026-11-22T19:05:32Z,login shell-commands,ssh,CN,"AS37963 Hangzhou Alibaba Advertising Co.,Ltd.",2,
-209.99.190.215,attacker,2026-11-21T19:59:15Z,2026-11-22T18:58:19Z,login shell-commands,ssh,CH,AS402253 SKN Subnet & Telecom Ltd,465,
+209.99.190.215,attacker,2026-11-21T20:41:46Z,2026-11-22T18:58:19Z,login shell-commands,ssh,CH,AS402253 SKN Subnet & Telecom Ltd,436,
 65.20.160.228,infected-device,2026-11-22T18:50:33Z,2026-11-22T18:50:33Z,login,telnet,IQ,AS203214 Hulum Almustakbal Company for Communication Engineering and Services Ltd,1,
 85.108.156.17,infected-device,2026-11-22T18:49:10Z,2026-11-22T18:49:10Z,login,telnet,TR,AS9121 Turk Telekomunikasyon Anonim Sirketi,1,
 94.184.25.106,attacker,2026-11-22T18:37:13Z,2026-11-22T18:37:13Z,login,ssh,IR,,1,
@@ -4857,7 +4859,7 @@ ip,list,first_seen,last_seen,activity,protocols,country,asn,events,samples_sha25
 51.186.187.39,infected-device,2026-11-22T06:06:45Z,2026-11-22T06:06:58Z,login shell-commands,telnet,IE,AS5607 Sky UK Limited,50,
 35.210.125.227,attacker,2026-11-22T05:00:28Z,2026-11-22T05:36:57Z,login,ssh,BE,AS43515 Google Ireland Limited,2,
 168.196.71.210,infected-device,2026-11-22T05:22:55Z,2026-11-22T05:22:55Z,login,telnet,BR,AS28343 UNIFIQUE TELECOMUNICACOES S/A,1,
-169.128.70.53,attacker,2026-11-21T20:30:35Z,2026-11-22T05:18:43Z,login shell-commands,telnet,US,AS214693 Fusiora OU,82,264fa37f61f8bcd1110ca64ef55a2ad58c83024bf58b7f40ec7c0d21897ab42b c58cec9301826c2757e01e9a8511eed6e8cca1a7e0c5a79fce888b15bba2a08c
+169.128.70.53,attacker,2026-11-21T20:54:30Z,2026-11-22T05:18:43Z,login shell-commands,telnet,US,AS214693 Fusiora OU,77,264fa37f61f8bcd1110ca64ef55a2ad58c83024bf58b7f40ec7c0d21897ab42b c58cec9301826c2757e01e9a8511eed6e8cca1a7e0c5a79fce888b15bba2a08c
 223.109.52.26,attacker,2026-11-22T05:15:08Z,2026-11-22T05:15:09Z,login shell-commands,ssh,CN,AS56046 China Mobile communications corporation,2,
 121.29.4.60,attacker,2026-11-22T05:04:51Z,2026-11-22T05:04:52Z,login shell-commands,ssh,CN,AS4837 CHINA UNICOM China169 Backbone,2,
 70.107.201.102,infected-device,2026-11-22T04:59:15Z,2026-11-22T04:59:15Z,login,telnet,US,AS701 Verizon Business,1,
@@ -4892,6 +4894,3 @@ ip,list,first_seen,last_seen,activity,protocols,country,asn,events,samples_sha25
 166.62.102.109,attacker,2026-11-21T21:43:08Z,2026-11-21T21:43:27Z,login shell-commands,telnet,US,"AS398101 GoDaddy.com, LLC",6,
 79.117.192.7,infected-device,2026-11-21T21:12:23Z,2026-11-21T21:12:23Z,login,telnet,ES,AS57269 DIGI SPAIN TELECOM S.A,1,
 182.32.229.84,infected-device,2026-11-21T21:07:11Z,2026-11-21T21:08:29Z,login shell-commands,telnet,CN,AS4134 CHINANET BACKBONE,61,
-187.14.82.243,attacker,2026-11-21T20:30:24Z,2026-11-21T20:31:14Z,service-bruteforce,vnc,LV,AS207137 PacketHub S.A.,11,
-95.165.172.203,infected-device,2026-11-21T20:11:26Z,2026-11-21T20:11:26Z,login,telnet,RU,AS25513 PJSC Moscow city telephone network,1,
-186.19.123.214,infected-device,2026-11-21T19:58:40Z,2026-11-21T19:58:40Z,login,telnet,AR,AS27747 Telecentro S.A.,1,
