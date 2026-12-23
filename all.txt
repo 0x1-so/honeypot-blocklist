@@ -1,5 +1,5 @@
 # All attack sources (blocklist.txt + infected-devices.txt)
-# 4956 addresses seen within the last 30 days (update time: data.json)
+# 4958 addresses seen within the last 30 days (update time: data.json)
 # source: two honeypot sensors, see README.md for what gets an address listed
 1.49.9.194
 1.64.189.66
@@ -715,6 +715,7 @@
 43.138.102.124
 43.139.177.232
 43.142.110.160
+43.153.35.126
 43.153.43.188
 43.153.122.166
 43.153.138.208
@@ -3728,6 +3729,7 @@
 177.162.152.133
 177.202.79.226
 177.223.160.27
+177.224.38.86
 177.225.90.80
 177.244.112.18
 178.27.90.142
