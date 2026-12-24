@@ -1,5 +1,5 @@
 # Attack sources (datacenter, VPS, proxy or unclassified)
-# 3692 addresses seen within the last 30 days (update time: data.json)
+# 3695 addresses seen within the last 30 days (update time: data.json)
 # source: two honeypot sensors, see README.md for what gets an address listed
 1.14.1.5
 1.49.9.194
@@ -761,6 +761,7 @@
 45.164.39.253
 45.164.251.106
 45.169.200.254
+45.170.83.146
 45.171.207.6
 45.172.152.74
 45.174.162.68
@@ -771,6 +772,7 @@
 45.191.132.3
 45.194.92.23
 45.194.92.58
+45.194.92.73
 45.194.92.124
 45.195.221.26
 45.197.237.232
@@ -2344,6 +2346,7 @@
 129.121.136.31
 129.121.136.199
 129.121.137.135
+129.121.138.48
 129.121.139.180
 129.121.139.243
 129.121.140.56
