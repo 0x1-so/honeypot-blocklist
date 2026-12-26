@@ -1,5 +1,5 @@
 # Likely infected devices (residential/business lines with Mirai-style behaviour)
-# 1481 addresses seen within the last 30 days (update time: data.json)
+# 1480 addresses seen within the last 30 days (update time: data.json)
 # source: two honeypot sensors, see README.md for what gets an address listed
 1.64.189.66
 1.64.220.88
@@ -190,6 +190,7 @@
 45.85.65.74
 45.85.215.53
 45.116.251.170
+45.119.135.27
 45.128.188.116
 45.167.233.27
 45.168.113.86
@@ -352,7 +353,6 @@
 78.61.90.109
 78.84.5.113
 78.85.30.35
-78.85.49.46
 78.130.145.89
 78.139.197.102
 78.179.148.107
@@ -1448,7 +1448,6 @@
 220.120.83.75
 220.121.165.165
 220.124.208.79
-220.125.114.102
 220.133.162.106
 220.133.249.76
 220.135.196.32
